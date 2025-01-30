@@ -133,7 +133,6 @@ To demonstrate authentication by verifying usernames and passwords using a Pytho
 3. What are the weaknesses of basic encryption, hashing, and authentication?  
 
 ---
-<html><head></head><body><p>Here’s the <strong>step-by-step guide</strong> for <strong>Activity 2</strong> with Windows-compatible instructions. This includes how to use OpenSSL, Command Prompt (CMD), and PowerShell.</p>
 <hr>
 <h1><strong>Step-by-Step Process for Activity 2 (Windows Version)</strong></h1>
 <p>💡 <strong>Prerequisites:</strong></p>

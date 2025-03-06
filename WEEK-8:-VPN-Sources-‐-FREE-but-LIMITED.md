@@ -61,7 +61,7 @@ Azure Free Tier | 750 hours/month | ✅ Supports Windows/Linux VPN
 </ol>
 <hr>
 <h3><strong>Can You Develop a VPN Project for Free?</strong></h3>
-<p>✅ <strong>Yes!</strong> You can build a working VPN without spending anything by using:</p>
+<p> <strong></strong> You can build a working VPN without spending anything by using:</p>
 <ul>
 <li><strong>Free Cloud VMs</strong> (Oracle, AWS, Google Cloud)</li>
 <li><strong>Open-source VPN software</strong> (WireGuard, OpenVPN, SoftEther)</li>
